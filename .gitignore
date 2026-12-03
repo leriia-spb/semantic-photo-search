@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.idea/
+*.egg-info/
+*.part
+
+# генерируются: модели, индекс, демо-фототека
+models/
+index/
+demo_photos/

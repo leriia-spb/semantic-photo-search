@@ -1,0 +1,106 @@
+{
+ "env": {
+  "machine": "AMD64 · AMD64 Family 23 Model 1 Stepping 1, AuthenticAMD · Windows-10-10.0.19045-SP0",
+  "torch": "2.14.1+cpu",
+  "onnxruntime": "1.23.2",
+  "date": "2026-12-01"
+ },
+ "model": "ViT-B-32_openai",
+ "vision": [
+  {
+   "engine": "torch-fp32",
+   "batch": 1,
+   "mean_ms": 193.59,
+   "p50_ms": 190.82,
+   "p95_ms": 215.28,
+   "imgs_per_sec": 5.2
+  },
+  {
+   "engine": "onnx-fp32",
+   "batch": 1,
+   "mean_ms": 131.56,
+   "p50_ms": 126.03,
+   "p95_ms": 181.53,
+   "imgs_per_sec": 7.6
+  },
+  {
+   "engine": "onnx-int8",
+   "batch": 1,
+   "mean_ms": 111.81,
+   "p50_ms": 107.98,
+   "p95_ms": 144.28,
+   "imgs_per_sec": 8.9
+  },
+  {
+   "engine": "torch-fp32",
+   "batch": 8,
+   "mean_ms": 818.08,
+   "p50_ms": 797.51,
+   "p95_ms": 939.24,
+   "imgs_per_sec": 9.8
+  },
+  {
+   "engine": "onnx-fp32",
+   "batch": 8,
+   "mean_ms": 684.89,
+   "p50_ms": 678.5,
+   "p95_ms": 799.77,
+   "imgs_per_sec": 11.7
+  },
+  {
+   "engine": "onnx-int8",
+   "batch": 8,
+   "mean_ms": 592.08,
+   "p50_ms": 579.05,
+   "p95_ms": 668.73,
+   "imgs_per_sec": 13.5
+  },
+  {
+   "engine": "torch-fp32",
+   "batch": 32,
+   "mean_ms": 2576.74,
+   "p50_ms": 2523.93,
+   "p95_ms": 2794.31,
+   "imgs_per_sec": 12.4
+  },
+  {
+   "engine": "onnx-fp32",
+   "batch": 32,
+   "mean_ms": 2184.47,
+   "p50_ms": 2171.2,
+   "p95_ms": 2323.01,
+   "imgs_per_sec": 14.6
+  },
+  {
+   "engine": "onnx-int8",
+   "batch": 32,
+   "mean_ms": 1959.02,
+   "p50_ms": 1950.25,
+   "p95_ms": 2026.23,
+   "imgs_per_sec": 16.3
+  }
+ ],
+ "text": [
+  {
+   "engine": "torch-fp32",
+   "batch": null,
+   "mean_ms": 98.91,
+   "p50_ms": 98.01,
+   "p95_ms": 113.41,
+   "imgs_per_sec": null
+  },
+  {
+   "engine": "onnx-fp32",
+   "batch": null,
+   "mean_ms": 75.76,
+   "p50_ms": 72.32,
+   "p95_ms": 93.1,
+   "imgs_per_sec": null
+  }
+ ],
+ "sizes_mb": {
+  "ViT-B-32_openai_text.onnx": 254.1,
+  "ViT-B-32_openai_vision.onnx": 351.5,
+  "ViT-B-32_openai_vision_int8.onnx": 96.0
+ }
+}
